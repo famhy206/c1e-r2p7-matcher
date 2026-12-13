@@ -1,9 +1,0 @@
-name: prt-stack2
-on:
-  pull_request_target:
-permissions: {}
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo P7R2_STACK_SECOND_RAN
