@@ -1,1 +1,1 @@
-cell 4 interior-dot
+cell 5 interior-dslash
