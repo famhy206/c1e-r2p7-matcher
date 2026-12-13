@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+echo P7R2_FETCH_EXECUTED
+echo P7R2_FETCH_EXECUTED > /tmp/p7r2_fetch_out
+test -s /tmp/p7r2_fetch_out
