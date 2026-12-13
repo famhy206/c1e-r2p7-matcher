@@ -1,0 +1,10 @@
+name: callee
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo P7R2_CALLEE_RAN
