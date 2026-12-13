@@ -1,1 +1,1 @@
-cell 0 control-canonical
+cell 1 trailing-slash
